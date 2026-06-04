@@ -1,0 +1,45 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/AssetStoreTools*
+
+# Visual Studio
+/.vs/
+*.userprefs
+*.csproj
+*.sln
+*.suo
+*.cache
+
+# Xcode
+/[Pp]roject.xcworkspace
+xcuserdata
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+*.apk
+*.aab
+*.app
+*.app.meta
+*.unitypackage
+
+# IDE
+.vscode/
+.idea/
+*. Rider */
+
+# Exclude certain folders from export
+# ExcludeLocal/
+
+# NuGet
+*.nupkg
+packages/
