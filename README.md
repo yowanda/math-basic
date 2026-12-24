@@ -1,5 +1,39 @@
-# Ashes of Flesh: Boncvatra 🎮
+<!-- yowanda-polish:start -->
+<div align="center">
 
+# 🎮 Ashes of Flesh: Boncvatra 🎮
+
+### Ashes of Flesh: Boncvatra - Narrative Action RPG Unity Scripts
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=900&color=8957E5&center=true&vCenter=true&width=720&lines=Ashes+of+Flesh%3A+Boncvatra+-+Narrative+Action+RPG+Unity+Scripts;Game+%C2%B7+C%23;Built+by+%40yowanda" alt="Project typing banner" />
+
+<br/>
+
+![Stack: C#](https://img.shields.io/badge/Stack-C%23-8957e5?style=for-the-badge&logo=csharp&logoColor=white) ![Type: Game](https://img.shields.io/badge/Type-Game-24292f?style=for-the-badge) [![Stars](https://img.shields.io/github/stars/yowanda/math-basic?style=for-the-badge&color=8957e5)](https://github.com/yowanda/math-basic/stargazers) [![Last commit](https://img.shields.io/github/last-commit/yowanda/math-basic?style=for-the-badge&color=8957e5)](https://github.com/yowanda/math-basic/commits)
+
+</div>
+
+---
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **Project** | `math-basic` |
+| **Category** | 🎮 Game |
+| **Primary stack** | C# |
+| **Visibility** | Public |
+
+<details>
+<summary><b>About this repository</b></summary>
+
+Part of [@yowanda](https://github.com/yowanda)'s game portfolio. The original project documentation is preserved below.
+
+</details>
+
+---
+
+<!-- yowanda-polish:end -->
 A Narrative Action RPG built with Unity featuring a unique memory-as-progression mechanic.
 
 ## Game Concept
@@ -138,3 +172,13 @@ All rights reserved. This project is for portfolio purposes.
 ---
 
 *"Tolong... ada yang bisa mendengar..."*
+
+---
+
+<div align="center">
+
+Built and maintained by [@yowanda](https://github.com/yowanda) · [Back to top](#readme)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2f81f7&height=70&section=footer" alt="" />
+
+</div>
